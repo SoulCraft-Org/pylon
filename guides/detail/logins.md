@@ -20,6 +20,16 @@ flowchart LR
 
 Harden the identity providers first: every vendor you reach through one inherits its security. Remove an old factor only after all six steps pass.
 
+## See what each provider links
+
+Check these after step 5, and again before you remove an old factor.
+
+| Provider | Where | Source |
+| --- | --- | --- |
+| Apple | Settings or System Settings, your name, Sign in with Apple | [Sign in with Apple apps](https://support.apple.com/en-us/102571), read 2026-12-05 |
+| Google | Google Account, Third-party connections, Manage linked apps | [Linked apps](https://support.google.com/accounts/answer/13533235), read 2026-12-05 |
+| Microsoft | Privacy, Apps and services that can access your data | [Privacy settings](https://support.microsoft.com/en-us/office/security-privacy/where-can-i-find-privacy-settings-in-microsoft-products), read 2026-12-05 |
+
 ## The catalog
 
 | Rows | Verified | Passkey offered | Social sign-in only |

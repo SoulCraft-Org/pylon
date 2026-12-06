@@ -16,8 +16,6 @@ What goes wrong when you move accounts. The steps are in [Logins: six steps and 
 | Docker CLI with 2FA on | A password sign-in fails. Use a personal access token | [Docker 2FA](https://docs.docker.com/security/authentication/2fa/), read 2026-12-05 |
 | Docker's recovery code | There is one. It works once, signs you in and turns 2FA off | [Recover your Docker account](https://docs.docker.com/security/2fa/recover-hub-account/), read 2026-12-05 |
 | Closing a stray DigitalOcean account | First delete or hand over each team you solely own that has other members | [Deactivate an account](https://docs.digitalocean.com/platform/accounts/deactivate/), read 2026-12-05 |
-| Groq sign-up with an outlook.com address | Refused, also through GitHub when the GitHub email is at outlook.com | Seen on console.groq.com, 2026-11-22 |
-| Linking Google at LM Studio | The account email can no longer be changed | Seen in LM Studio account settings, 2026-11-22 |
 | A social button on a site you have not used | DigitalOcean, Vast.ai and NVIDIA make a new account at once, with no question. Sign in the way you signed up | Seen 2026-11-22 |
 | A second provider at NVIDIA | Apple or Google under another email makes a second, empty account; its settings can only unlink | [NVIDIA security settings](https://profile.nvgs.nvidia.com/security), seen 2026-11-22 |
 | Extra accounts for more free use | NVIDIA's terms forbid using it "to avoid incurring fees or exceeding use limits or quotas" | [NVIDIA Technology Access Terms](https://developer.nvidia.com/legal/terms) 5(n), read 2026-11-22 |

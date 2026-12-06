@@ -138,7 +138,10 @@
       "signin": [
         "email-password",
         "other",
-        "sso"
+        "sso",
+        "google",
+        "github",
+        "apple"
       ],
       "passkey": "2fa",
       "twofa": [
@@ -159,9 +162,10 @@
         "https://docs.aws.amazon.com/signin/latest/userguide/how-to-sign-in.html",
         "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa_lost-or-broken.html",
         "https://docs.aws.amazon.com/IAM/latest/UserGuide/enable-mfa-for-root.html",
-        "https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-update-root-user-email.html"
+        "https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-update-root-user-email.html",
+        "https://docs.aws.amazon.com/accounts/latest/reference/sign-in-new.html"
       ],
-      "checked": "2026-11-23",
+      "checked": "2026-12-05",
       "verified": true
     },
     {
@@ -738,7 +742,9 @@
       ],
       "signin": [
         "email-password",
-        "passkey"
+        "passkey",
+        "google",
+        "apple"
       ],
       "passkey": "both",
       "twofa": [
@@ -758,9 +764,10 @@
       "sources_extra": [
         "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/about-two-factor-authentication",
         "https://docs.github.com/en/authentication/authenticating-with-a-passkey/about-passkeys",
-        "https://docs.github.com/en/account-and-profile/how-tos/email-preferences/changing-your-primary-email-address"
+        "https://docs.github.com/en/account-and-profile/how-tos/email-preferences/changing-your-primary-email-address",
+        "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github"
       ],
-      "checked": "2026-11-23",
+      "checked": "2026-12-05",
       "verified": true
     },
     {
@@ -1025,14 +1032,15 @@
       "link": null,
       "email_change": null,
       "security_url": null,
-      "trap": "Paid plans work only for personal @gmail.com accounts, so a Workspace sign-in pushes people to a second account.",
+      "trap": "Jules winds down on December 31, 2026 and is read-only after November 11, 2026.",
       "source": "https://jules.google/docs",
       "sources_extra": [
         "https://jules.google/docs/usage-limits/",
         "https://jules.google/docs/faq/",
-        "https://support.google.com/accounts/answer/185839"
+        "https://support.google.com/accounts/answer/185839",
+        "https://jules.google/docs/changelog/2026-10-29/"
       ],
-      "checked": "2026-11-23",
+      "checked": "2026-12-05",
       "verified": true
     },
     {
@@ -1295,6 +1303,7 @@
       "signin": [
         "email-password",
         "passkey",
+        "github",
         "other"
       ],
       "passkey": "both",
@@ -1308,7 +1317,7 @@
       ],
       "own_2fa": true,
       "recovery_codes": true,
-      "link": "no",
+      "link": "email-match",
       "email_change": true,
       "security_url": "https://account.microsoft.com/security",
       "trap": "Losing your only passkey could lock you out; Microsoft recommends passkeys in two storage locations, and is phasing out SMS for personal accounts.",
@@ -1322,9 +1331,10 @@
         "https://support.microsoft.com/en-us/accounts-billing/manage/combining-microsoft-accounts",
         "https://support.microsoft.com/en-us/accounts-billing/manage/link-your-google-account-and-microsoft-account",
         "https://support.microsoft.com/en-us/accounts-billing/manage/change-the-email-address-or-phone-number-for-your-microsoft-account",
-        "https://support.microsoft.com/en-us/accounts-billing/manage/microsoft-to-stop-sending-sms-codes-for-personal-accounts"
+        "https://support.microsoft.com/en-us/accounts-billing/manage/microsoft-to-stop-sending-sms-codes-for-personal-accounts",
+        "https://support.microsoft.com/en-us/accounts-billing/manage/link-your-github-account-and-microsoft-account"
       ],
-      "checked": "2026-11-23",
+      "checked": "2026-12-05",
       "verified": true
     },
     {

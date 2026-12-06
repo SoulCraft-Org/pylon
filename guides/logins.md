@@ -34,6 +34,6 @@ flowchart LR
 | A code in Passwords | Edit the site's entry, choose Set Up Code, paste the setup key | [Verification codes](https://support.apple.com/guide/passwords/mchl873a6e72/mac), read 2026-11-22 |
 | Passkeys made in Chrome | iCloud Keychain, once Chrome is allowed to use it | [Passkeys on iCloud Keychain](https://developer.chrome.com/blog/passkeys-on-icloud-keychain), read 2026-11-22 |
 | Recovery codes | The site's Passwords entry, plus one printed copy per identity provider | Print it: it is the way in when the vault is locked |
-| One entry per site | Give the password entry exactly the passkey entry's user name, capitals included: the two join. A Sign in with Apple entry stays apart and holds no code | Seen in the Passwords app, 2026-11-22 |
+| One entry per site | Give the password entry exactly the passkey entry's user name, capitals included: the two join. A Sign in with Apple entry stays apart and holds no code | [WWDC24 session 10125](https://developer.apple.com/videos/play/wwdc2024/10125/), read 2026-12-05. Seen in the Passwords app, 2026-11-22 |
 
 Six steps for one account: [Logins: six steps and the catalog](detail/logins.md). Traps: [Logins traps](detail/logins-traps.md).

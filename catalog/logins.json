@@ -1,7 +1,7 @@
 {
   "version": 1,
   "about": "What each vendor offers for signing in: methods, passkeys, 2FA, linking and email change. Vendor facts only, each read on the vendor's own pages on the date in checked.",
-  "checked": "2026-11-24",
+  "checked": "2026-12-05",
   "rows": [
     {
       "id": "amd-developer-cloud",
@@ -1441,7 +1441,7 @@
         "email"
       ],
       "own_2fa": true,
-      "recovery_codes": true,
+      "recovery_codes": false,
       "link": "email-match",
       "email_change": true,
       "security_url": "https://profile.nvgs.nvidia.com/security",
@@ -1453,7 +1453,7 @@
         "https://login.nvgs.nvidia.com/assets/i18n/en-US.json",
         "https://profile.nvgs.nvidia.com/profile/assets/i18n/help/en-US.json"
       ],
-      "checked": "2026-11-23",
+      "checked": "2026-12-05",
       "verified": true
     },
     {

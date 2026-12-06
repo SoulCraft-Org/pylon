@@ -34,9 +34,9 @@ Check these after step 5, and again before you remove an old factor.
 
 | Rows | Verified | Passkey offered | Social sign-in only |
 | --- | --- | --- | --- |
-| 66 | 58 | 13 | 8 |
+| 66 | 58 | 14 | 8 |
 
-Counts are from `catalog/logins.json`, counted on 2026-11-24. A `null` field means the vendor's own pages did not say. Fill one in through [CONTRIBUTING.md](../../CONTRIBUTING.md) or the Sign-in facts issue form.
+Counts are from `catalog/logins.json`, counted on 2026-12-06. A `null` field means the vendor's own pages did not say. Fill one in through [CONTRIBUTING.md](../../CONTRIBUTING.md) or the Sign-in facts issue form.
 
 ## Commands
 

@@ -36,6 +36,7 @@
       ],
       "signin": [
         "google",
+        "apple",
         "email-link",
         "sso"
       ],
@@ -51,9 +52,10 @@
       "sources_extra": [
         "https://support.claude.com/en/articles/13371040-log-in-to-your-console-account",
         "https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account",
-        "https://support.claude.com/en/collections/9811145-account-management"
+        "https://support.claude.com/en/collections/9811145-account-management",
+        "https://status.claude.com/incidents/1lglzf469c0z"
       ],
-      "checked": "2026-11-23",
+      "checked": "2026-12-05",
       "verified": true
     },
     {

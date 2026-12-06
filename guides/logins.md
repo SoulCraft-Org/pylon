@@ -19,7 +19,7 @@ flowchart LR
 | --- | --- | --- |
 | ① Sign-in order | 🐙 GitHub → 🍎 Apple → 🪟 Microsoft → 🔎 Google → ✉️ email + password | One order is one habit. Change `order` in `sites.json` |
 | 🏛️ Identity providers | Their own passkey, never another provider | A provider reached through another one falls with it |
-| ✉️ Email | 🍎 🪟 🔎 services: that company's account. All else: one public address | The address on your password vault stays private |
+| ✉️ Email | 🍎 🪟 🔎 services: that company's account. All else: one public address | The address that signs in to your password vault stays private |
 | 🙈 Hide My Email | Not on accounts you link | A relay address matches no other sign-in, so a link fails or makes a second account |
 | 🔢 Codes | 🔐 Apple Passwords. 🪟 accounts: Microsoft Authenticator. 🔎 accounts: Google Authenticator | Change `codes` in `sites.json` |
 

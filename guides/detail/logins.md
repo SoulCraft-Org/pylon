@@ -18,7 +18,7 @@ flowchart LR
 | 5 🔗 Link | Link from account settings, never by a fresh sign-in through a second provider |
 | 6 🧪 Test | Sign out, then sign in with the new method in a private window |
 
-🏛️ Identity providers first: every vendor reached through one inherits its security. ✂️ Remove an old factor only after all six steps pass.
+🏛️ Harden identity providers first: every vendor reached through one inherits its security. ✂️ Remove an old factor only after all six steps pass.
 
 ## 🔗 See what each provider links
 

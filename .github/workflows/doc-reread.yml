@@ -40,7 +40,7 @@ jobs:
       ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
       ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
       ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
-      ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ runner.temp }}/gha-jwt
+    # ANTHROPIC_IDENTITY_TOKEN_FILE sits on each step that reads it: job-level env has no runner context.
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -54,6 +54,8 @@ jobs:
           persist-credentials: false
 
       - name: Fetch GitHub OIDC token
+        env:
+          ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ runner.temp }}/gha-jwt
         run: |
           set -euo pipefail
           curl -sS -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
@@ -61,6 +63,8 @@ jobs:
             | jq -r .value > "$ANTHROPIC_IDENTITY_TOKEN_FILE"
 
       - name: Re-read the cited docs
+        env:
+          ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ runner.temp }}/gha-jwt
         run: |
           set -uo pipefail
           node .git-crafter/tools/doc_reread.mjs --root . --max-pages 20 | tee "$RUNNER_TEMP/reread.md" >> "$GITHUB_STEP_SUMMARY"

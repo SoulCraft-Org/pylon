@@ -1,7 +1,7 @@
 {
   "version": 1,
   "about": "What each vendor offers for signing in: methods, passkeys, 2FA, linking and email change. Vendor facts only, each read on the vendor's own pages on the date in checked.",
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "rows": [
     {
       "id": "amd-developer-cloud",
@@ -101,9 +101,10 @@
       ],
       "signin": [
         "email-password",
+        "passkey",
         "other"
       ],
-      "passkey": null,
+      "passkey": "signin",
       "twofa": [
         "push",
         "sms",
@@ -121,9 +122,10 @@
         "https://support.apple.com/en-us/102641",
         "https://support.apple.com/en-us/102529",
         "https://support.apple.com/en-us/109353",
-        "https://support.apple.com/en-us/109345"
+        "https://support.apple.com/en-us/109345",
+        "https://account.apple.com/sign-in"
       ],
-      "checked": "2026-11-23",
+      "checked": "2026-12-06",
       "verified": true
     },
     {
@@ -520,14 +522,15 @@
       "own_2fa": null,
       "recovery_codes": null,
       "link": null,
-      "email_change": null,
+      "email_change": false,
       "security_url": null,
       "trap": "SSO accounts cannot use the desktop app or accept workspace invite links yet; an admin must add them directly.",
       "source": "https://docs.comfy.org/account/login",
       "sources_extra": [
-        "https://docs.comfy.org/account/create-account"
+        "https://docs.comfy.org/account/create-account",
+        "https://docs.comfy.org/account/delete-account"
       ],
-      "checked": "2026-11-23",
+      "checked": "2026-12-06",
       "verified": true
     },
     {
@@ -1254,14 +1257,16 @@
       "own_2fa": null,
       "recovery_codes": null,
       "link": null,
-      "email_change": null,
+      "email_change": false,
       "security_url": null,
-      "trap": null,
+      "trap": "The email locks while Google is linked, and settings cannot unlink Google. Ask LM Studio by email to change it.",
       "source": "https://lmstudio.ai/login",
       "sources_extra": [
-        "https://lmstudio.ai/enterprise-login"
+        "https://lmstudio.ai/enterprise-login",
+        "https://lmstudio.ai/settings/account",
+        "https://lmstudio.ai/privacy"
       ],
-      "checked": "2026-11-23",
+      "checked": "2026-12-06",
       "verified": true
     },
     {
@@ -1558,15 +1563,16 @@
       "twofa": null,
       "own_2fa": null,
       "recovery_codes": null,
-      "link": null,
-      "email_change": null,
+      "link": "email-match",
+      "email_change": false,
       "security_url": null,
-      "trap": null,
+      "trap": "The account panel cannot change the email, and Google links only when its email matches. Ask through the support ticket form.",
       "source": "https://openrouter.ai/sign-in",
       "sources_extra": [
-        "https://openrouter.ai/docs/faq"
+        "https://openrouter.ai/docs/faq",
+        "https://openrouter.ai/support/new"
       ],
-      "checked": "2026-11-22",
+      "checked": "2026-12-06",
       "verified": false
     },
     {

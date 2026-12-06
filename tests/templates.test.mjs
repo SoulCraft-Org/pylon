@@ -452,16 +452,16 @@ test('logins: sync.sh copies the catalog, the sheet and the board at one commit 
   const sha = '0123456789abcdef0123456789abcdef01234567';
   const r = loginsSync();
   assert.equal(r.out.status, 0, r.out.stderr);
-  assert.equal(r.at('PIN'), `SoulCraft-Org/compute-crafter@${sha}\n`);
+  assert.equal(r.at('PIN'), `SoulCraft-Org/pylon@${sha}\n`);
   for (const [name, [, file]] of Object.entries(LOGINS_FILES)) assert.equal(r.at(name), readFileSync(file, 'utf8'), name);
   assert.deepEqual(readdirSync(r.vendor).sort(), ['PIN', 'board.html', 'logins.json', 'sheet.sh'], 'no temp file is left in vendor/');
   assert.deepEqual(r.log.trim().split('\n'), [
-    'api repos/SoulCraft-Org/compute-crafter/commits/main -q .sha',
-    `api repos/SoulCraft-Org/compute-crafter/contents/catalog/logins.json?ref=${sha} -H Accept: application/vnd.github.raw`,
-    `api repos/SoulCraft-Org/compute-crafter/contents/templates/logins/sheet.sh?ref=${sha} -H Accept: application/vnd.github.raw`,
-    `api repos/SoulCraft-Org/compute-crafter/contents/templates/logins/board.html?ref=${sha} -H Accept: application/vnd.github.raw`,
+    'api repos/SoulCraft-Org/pylon/commits/main -q .sha',
+    `api repos/SoulCraft-Org/pylon/contents/catalog/logins.json?ref=${sha} -H Accept: application/vnd.github.raw`,
+    `api repos/SoulCraft-Org/pylon/contents/templates/logins/sheet.sh?ref=${sha} -H Accept: application/vnd.github.raw`,
+    `api repos/SoulCraft-Org/pylon/contents/templates/logins/board.html?ref=${sha} -H Accept: application/vnd.github.raw`,
   ], 'every file is read at the SHA the first call gave, never at a branch');
-  assert.match(r.out.stdout, new RegExp(`from SoulCraft-Org/compute-crafter at ${sha}`));
+  assert.match(r.out.stdout, new RegExp(`from SoulCraft-Org/pylon at ${sha}`));
   assert.equal(statSync(join(r.vendor, 'sheet.sh')).mode & 0o777, 0o644);
 });
 

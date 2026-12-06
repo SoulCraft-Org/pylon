@@ -49,7 +49,7 @@ rows() {
          # A social sign-in brings the email of that provider; own credentials use the family email, else your primary.
          top: $top, email: ($site.email // (if (["github", "apple", "microsoft", "google"] | any(. == $top)) then $top
                                             else ($v.family // "primary") end)), passkey: ($v.passkey // null), codes: $codes,
-         link: ($v.link // null), email_change: ($v.email_change // null), verified: ($v.verified // false),
+         link: ($v.link // null), email_change: $v.email_change, verified: ($v.verified // false),
          security_url: ($v.security_url // null),
          checks: {
            # A password, a passkey and an emailed link are all your own credentials: any of them meets an own-credential top.

@@ -119,7 +119,7 @@ function fixture() {
   const rows = [
     { ...good(), id: 'acme-gpu', name: 'Acme GPU', signin: ['github', 'google', 'email-password'] },
     { ...good(), id: 'idp', name: 'Identity Co', lanes: ['identity'], signin: ['email-password', 'passkey', 'google'], passkey: 'both' },
-    { ...good(), id: 'social-only', name: 'Social Only', signin: ['google'], passkey: 'no', twofa: ['via-provider'], own_2fa: false, recovery_codes: false, link: 'no' },
+    { ...good(), id: 'social-only', name: 'Social Only', signin: ['google'], passkey: 'no', twofa: ['via-provider'], own_2fa: false, recovery_codes: false, link: 'no', email_change: false },
   ];
   writeFileSync(join(dir, 'catalog.json'), JSON.stringify({ version: 1, about: 'fixture', checked: '2026-11-22', rows }));
   writeFileSync(join(dir, 'sites.json'), JSON.stringify({ version: 1, sites: [
@@ -154,6 +154,8 @@ test('sheet.sh --json scores each site: the identity provider uses its own passk
   assert.equal(by.acme.green, false);
   assert.equal(by.social.codes, 'via-provider');
   assert.equal(by.social.checks.codes, null);
+  // jq's // treats false as missing: a vendor that says no stays no.
+  assert.equal(by.social.email_change, false);
   assert.equal(by.gone.known, false);
 });
 

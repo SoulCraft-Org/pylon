@@ -7,9 +7,6 @@ What goes wrong when you move accounts. The steps are in [Logins: six steps and 
 | Moving codes out of Google Authenticator | Its export QR code holds every secret at once. Re-enrol each site instead | [Google Authenticator](https://support.google.com/accounts/answer/1066447), read 2026-11-22 |
 | A new authenticator | On many sites it replaces the old one at once | Save recovery codes first (step 1) |
 | Adding an email to an Apple Account | Every extra email and phone number on file signs in to it | [Apple Account email addresses](https://support.apple.com/en-us/102529), read 2026-12-05 |
-| A passkey and a password that will not join in Passwords | A rename that changes only capitals does not take: rename to another name, then to the match. A subdomain passkey joins the main-domain password | Seen in the Passwords app, 2026-11-22 |
-| Renaming a passkey entry | The passkey keeps working | Seen in the Passwords app, 2026-11-22 |
-| Passkey user names | GitHub saves its passkey under the user name with its capitals. Cloudflare saves a security-key passkey under a long id, so it lands on its own entry | Seen in the Passwords app, 2026-11-22 |
 | Social sign-in at DigitalOcean | Its 2FA covers password sign-ins only; with Google or GitHub, 2FA lives at that provider | [DigitalOcean 2FA](https://docs.digitalocean.com/platform/accounts/2fa/), read 2026-11-22 |
 | Changing the email at Cloudflare | It unlinks Apple; signing in with Apple again makes a new account | [Cloudflare login](https://developers.cloudflare.com/fundamentals/user-profiles/login/), read 2026-11-22 |
 | Together AI | Sign in only with the provider you signed up with; the email cannot be changed directly | [Together AI sign-in](https://api.together.ai/signin), read 2026-11-22 |

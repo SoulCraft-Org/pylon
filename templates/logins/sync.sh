@@ -1,15 +1,15 @@
 #!/usr/bin/env bash
-# sync.sh: copy the logins catalog, sheet.sh and board.html from one Compute Crafter commit into vendor/, and write vendor/PIN.
+# sync.sh: copy the logins catalog, sheet.sh and board.html from one Pylon commit into vendor/, and write vendor/PIN.
 #
 #   bash sync.sh [REF]             REF is a branch, tag or commit name, with no `..`; the default is main
-#   REPO=owner/name bash sync.sh   another repo, such as a fork; the default is SoulCraft-Org/compute-crafter
+#   REPO=owner/name bash sync.sh   another repo, such as a fork; the default is SoulCraft-Org/pylon
 #
 # Needs gh, signed in with gh auth login, and jq. No key goes in a command. vendor/PIN holds REPO@SHA, the full
 # commit all three files came from, so a copy never moves unseen. vendor/sheet.sh and vendor/board.html are that
 # commit's copies: compare them with the ones beside this script, and copy over yours when you want the newer ones.
 set -euo pipefail
 
-REPO=${REPO:-SoulCraft-Org/compute-crafter}
+REPO=${REPO:-SoulCraft-Org/pylon}
 REF=${1:-main}
 [ $# -le 1 ] || { echo "usage: bash sync.sh [REF]" >&2; exit 2; }
 case "$REPO" in

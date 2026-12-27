@@ -1,7 +1,7 @@
 {
  "version": 1,
  "about": "Free tiers and plans for compute, CI and AI inference, public fields only. Built by tools/catalog.py; every row names the vendor page it was read on and the date. verified: true means every figure was read on that first-party page on that date; false means it was not re-read since.",
- "checked": "2026-11-30",
+ "checked": "2026-12-27",
  "lanes": [
   "ci",
   "cpu",
@@ -328,6 +328,34 @@
    "source": "https://semaphore.io/pricing",
    "sources_extra": [],
    "checked": "2026-11-23",
+   "verified": true
+  },
+  {
+   "id": "zipline-free",
+   "name": "Zipline free minutes",
+   "provider": "Zipline",
+   "provider_hq": null,
+   "lanes": [
+    "ci"
+   ],
+   "models": "open",
+   "price_month": 0,
+   "currency": "USD",
+   "price_note": "Free minutes each month, then pay as you go.",
+   "includes": "12,000 vCPU-minutes per month for GitHub Actions jobs on Linux x64 runners, usable on any size from 2 to 64 vCPU and worth $12. That is 6,000 minutes on 2 vCPU or 1,500 on 8 vCPU. Memory, disk and 500 GiB of Actions cache per organization are included.",
+   "resets": "monthly",
+   "unit_cost_vs_payg": "Paid at $0.001 per vCPU-minute, billed by the millisecond, so 2 vCPU is $0.002/min. Actions cache above 500 GiB is $0.030 per GiB a month.",
+   "card": false,
+   "overage": "bills",
+   "trains_on_data": null,
+   "commercial_use": null,
+   "limits": "Linux x64 only: no Arm, macOS, Windows or GPU runners. A job runs for up to 6 hours. No limit on how many jobs run at once. The pages do not mention a card; the vendor says none is needed to start.",
+   "source": "https://zipline.fast/pricing",
+   "sources_extra": [
+    "https://zipline.fast/docs/billing",
+    "https://zipline.fast/docs/for-agents"
+   ],
+   "checked": "2026-12-27",
    "verified": true
   },
   {

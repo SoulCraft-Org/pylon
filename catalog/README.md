@@ -12,17 +12,17 @@ flowchart LR
 
 | Lane | Rows | Verified | Price 0 |
 | --- | --- | --- | --- |
-| ci | 12 | 12 | 8 |
+| ci | 13 | 13 | 9 |
 | cpu | 35 | 35 | 13 |
 | gpu | 41 | 40 | 9 |
 | inference | 36 | 32 | 15 |
 | hosting | 18 | 18 | 12 |
 | tools | 30 | 30 | 10 |
-| **All** | **172** | **167** | **67** |
+| **All** | **173** | **168** | **68** |
 
 Every row carries `models`: `open`, `closed` or `mixed`. The compute-list starter and the credits collector's catalog age use only `open` rows. The counts above stay whole-catalog.
 
-Counts are by each row's first lane, from `plans.json` checked on `2026-11-30`. Rows were read between `2026-11-23` and `2026-11-30`.
+Counts are by each row's first lane, from `plans.json` checked on `2026-12-27`. Rows were read between `2026-11-23` and `2026-12-27`.
 
 ## What a row is
 

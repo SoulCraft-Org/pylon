@@ -1,7 +1,7 @@
 {
   "version": 1,
   "about": "What each vendor offers for signing in: methods, passkeys, 2FA, linking and email change. Vendor facts only, each read on the vendor's own pages on the date in checked.",
-  "checked": "2026-12-06",
+  "checked": "2026-12-31",
   "rows": [
     {
       "id": "amd-developer-cloud",
@@ -319,6 +319,28 @@
       "verified": true
     },
     {
+      "id": "cherry-studio",
+      "name": "Cherry Studio",
+      "provider": "CherryHQ",
+      "family": null,
+      "lanes": [
+        "tools"
+      ],
+      "signin": null,
+      "passkey": null,
+      "twofa": null,
+      "own_2fa": null,
+      "recovery_codes": null,
+      "link": null,
+      "email_change": null,
+      "security_url": null,
+      "trap": null,
+      "source": "https://docs.cherry-ai.com/docs/en-us/advanced-basic/mcp",
+      "sources_extra": [],
+      "checked": "2026-12-31",
+      "verified": false
+    },
+    {
       "id": "circleci",
       "name": "CircleCI",
       "provider": "CircleCI",
@@ -562,6 +584,28 @@
       "verified": true
     },
     {
+      "id": "continue",
+      "name": "Continue",
+      "provider": "Continue Dev, Inc.",
+      "family": null,
+      "lanes": [
+        "tools"
+      ],
+      "signin": null,
+      "passkey": null,
+      "twofa": null,
+      "own_2fa": null,
+      "recovery_codes": null,
+      "link": null,
+      "email_change": null,
+      "security_url": null,
+      "trap": null,
+      "source": "https://docs.continue.dev/customize/deep-dives/mcp",
+      "sources_extra": [],
+      "checked": "2026-12-31",
+      "verified": false
+    },
+    {
       "id": "crusoe",
       "name": "Crusoe Cloud",
       "provider": "Crusoe Technologies LLC",
@@ -596,6 +640,28 @@
       ],
       "checked": "2026-11-23",
       "verified": true
+    },
+    {
+      "id": "deepseek-harness",
+      "name": "DeepSeek Harness",
+      "provider": "DeepSeek AI",
+      "family": null,
+      "lanes": [
+        "tools"
+      ],
+      "signin": null,
+      "passkey": null,
+      "twofa": null,
+      "own_2fa": null,
+      "recovery_codes": null,
+      "link": null,
+      "email_change": null,
+      "security_url": null,
+      "trap": null,
+      "source": "https://deepseek-harness.github.io/deepseek-harness/",
+      "sources_extra": [],
+      "checked": "2026-12-31",
+      "verified": false
     },
     {
       "id": "devin",
@@ -876,6 +942,28 @@
       "verified": true
     },
     {
+      "id": "goose",
+      "name": "Goose",
+      "provider": "Agentic AI Foundation",
+      "family": null,
+      "lanes": [
+        "tools"
+      ],
+      "signin": null,
+      "passkey": null,
+      "twofa": null,
+      "own_2fa": null,
+      "recovery_codes": null,
+      "link": null,
+      "email_change": null,
+      "security_url": null,
+      "trap": null,
+      "source": "https://goose-docs.ai",
+      "sources_extra": [],
+      "checked": "2026-12-31",
+      "verified": false
+    },
+    {
       "id": "greptile",
       "name": "Greptile",
       "provider": "Greptile",
@@ -925,6 +1013,28 @@
       "source": "https://console.groq.com/login",
       "sources_extra": [],
       "checked": "2026-11-22",
+      "verified": false
+    },
+    {
+      "id": "hermes",
+      "name": "Hermes",
+      "provider": "Nous Research",
+      "family": null,
+      "lanes": [
+        "tools"
+      ],
+      "signin": null,
+      "passkey": null,
+      "twofa": null,
+      "own_2fa": null,
+      "recovery_codes": null,
+      "link": null,
+      "email_change": null,
+      "security_url": null,
+      "trap": null,
+      "source": "https://hermes-agent.org/docs",
+      "sources_extra": [],
+      "checked": "2026-12-31",
       "verified": false
     },
     {
@@ -1107,6 +1217,28 @@
       "verified": true
     },
     {
+      "id": "kimi-code",
+      "name": "Kimi Code",
+      "provider": "Moonshot AI",
+      "family": null,
+      "lanes": [
+        "tools"
+      ],
+      "signin": null,
+      "passkey": null,
+      "twofa": null,
+      "own_2fa": null,
+      "recovery_codes": null,
+      "link": null,
+      "email_change": null,
+      "security_url": null,
+      "trap": null,
+      "source": "https://moonshotai.github.io/kimi-cli/",
+      "sources_extra": [],
+      "checked": "2026-12-31",
+      "verified": false
+    },
+    {
       "id": "kiro",
       "name": "Kiro",
       "provider": "Kiro (AWS)",
@@ -1197,6 +1329,28 @@
       ],
       "checked": "2026-11-23",
       "verified": true
+    },
+    {
+      "id": "librechat",
+      "name": "LibreChat",
+      "provider": "LibreChat",
+      "family": null,
+      "lanes": [
+        "tools"
+      ],
+      "signin": null,
+      "passkey": null,
+      "twofa": null,
+      "own_2fa": null,
+      "recovery_codes": null,
+      "link": null,
+      "email_change": null,
+      "security_url": null,
+      "trap": null,
+      "source": "https://www.librechat.ai/docs/configuration/librechat_yaml/object_structure/mcp_servers",
+      "sources_extra": [],
+      "checked": "2026-12-31",
+      "verified": false
     },
     {
       "id": "lightning-ai",
@@ -1499,6 +1653,28 @@
       "verified": false
     },
     {
+      "id": "open-webui",
+      "name": "Open WebUI",
+      "provider": "Open WebUI",
+      "family": null,
+      "lanes": [
+        "tools"
+      ],
+      "signin": null,
+      "passkey": null,
+      "twofa": null,
+      "own_2fa": null,
+      "recovery_codes": null,
+      "link": null,
+      "email_change": null,
+      "security_url": null,
+      "trap": null,
+      "source": "https://docs.openwebui.com/features/mcp/",
+      "sources_extra": [],
+      "checked": "2026-12-31",
+      "verified": false
+    },
+    {
       "id": "opencode",
       "name": "OpenCode Zen (opencode.ai)",
       "provider": "Anomaly (OpenCode)",
@@ -1619,6 +1795,28 @@
       "verified": true
     },
     {
+      "id": "paperclip",
+      "name": "Paperclip",
+      "provider": "Paperclip AI",
+      "family": null,
+      "lanes": [
+        "tools"
+      ],
+      "signin": null,
+      "passkey": null,
+      "twofa": null,
+      "own_2fa": null,
+      "recovery_codes": null,
+      "link": null,
+      "email_change": null,
+      "security_url": null,
+      "trap": null,
+      "source": "https://docs.paperclip.ing",
+      "sources_extra": [],
+      "checked": "2026-12-31",
+      "verified": false
+    },
+    {
       "id": "polar",
       "name": "Polar",
       "provider": "Polar",
@@ -1676,6 +1874,28 @@
       ],
       "checked": "2026-11-23",
       "verified": true
+    },
+    {
+      "id": "qwen-code",
+      "name": "Qwen Code",
+      "provider": "Alibaba Cloud",
+      "family": null,
+      "lanes": [
+        "tools"
+      ],
+      "signin": null,
+      "passkey": null,
+      "twofa": null,
+      "own_2fa": null,
+      "recovery_codes": null,
+      "link": null,
+      "email_change": null,
+      "security_url": null,
+      "trap": null,
+      "source": "https://qwenlm.github.io/qwen-code-docs/",
+      "sources_extra": [],
+      "checked": "2026-12-31",
+      "verified": false
     },
     {
       "id": "replicate",
